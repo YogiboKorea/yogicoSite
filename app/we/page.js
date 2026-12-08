@@ -46,8 +46,8 @@ export default function WePage() {
       <Brand1 id="sec5" />
       <Section6 id="sec5" />
       <Section7 id="sec6" />
-      <Brand2 id="sec5" /> 
-      <Brand3 id="sec5" /> 
+      {/* <Brand2 id="sec5" /> */}
+      {/* <Brand3 id="sec5" /> */}
     </div>
   );
 }

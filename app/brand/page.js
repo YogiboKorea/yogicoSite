@@ -11,7 +11,7 @@ import Section5 from './sections/Section5';
 
 
 
-const sectionIds = ['sec1', 'sec2', 'sec3', 'sec4'];
+const sectionIds = ['sec1', 'sec2', 'sec3'];
 
 export default function WePage() {
   return (
@@ -23,8 +23,8 @@ export default function WePage() {
       <Section1 id="sec1" />
       <Section2 id="sec2" />
       <Section3 id="sec3" />
-      <Section4 id="sec4" />
-      <Section5 id="sec5" />
+      {/* <Section4 id="sec4" /> */}
+      {/* <Section5 id="sec5" /> */}
 
 
 
